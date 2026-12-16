@@ -4,28 +4,21 @@
     <title>EMA Medicine Updates</title>
     <link>https://www.ema.europa.eu/en/medicines</link>
     <description><![CDATA[Monitored updates for specific medicines from the European Medicines Agency.]]></description>
-    <lastBuildDate>Tue, 15 Dec 2026 15:22:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:15:00 -0000</lastBuildDate>
     <atom:link href="https://igoraj.github.io/feedr/ema_updates.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 23, Status: Authorised</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro</link>
+      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro</guid>
+      <description><![CDATA[Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 23, Status: Authorised]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:15:00 -0000</pubDate>
+    </item>
     <item>
       <title>Kyinsu : EPAR - Product information</title>
       <link>https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_2.pdf</link>
       <guid isPermaLink="true">https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_2.pdf</guid>
       <description><![CDATA[Kyinsu : EPAR - Product information]]></description>
       <pubDate>Tue, 15 Dec 2026 15:22:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>Human medicines European public assessment report (EPAR): Ablymico, liraglutide, Date of authorisation: 15/07/2026, Revision: 1, Status: Authorised</title>
-      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/ablymico</link>
-      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/ablymico</guid>
-      <description><![CDATA[Human medicines European public assessment report (EPAR): Ablymico, liraglutide, Date of authorisation: 15/07/2026, Revision: 1, Status: Authorised]]></description>
-      <pubDate>Tue, 03 Nov 2026 13:25:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>Opinion/decision on a Paediatric investigation plan (PIP): Mounjaro, tirzepatide, decision type: PM: decision on the application for modification of an agreed PIP, therapeutic area: Other, PIP number: EMA/PE/0000245851</title>
-      <link>https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000245851</link>
-      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/paediatric-investigation-plans/ema-pe-0000245851</guid>
-      <description><![CDATA[Opinion/decision on a Paediatric investigation plan (PIP): Mounjaro, tirzepatide, decision type: PM: decision on the application for modification of an agreed PIP, therapeutic area: Other, PIP number: EMA/PE/0000245851]]></description>
-      <pubDate>Mon, 26 Oct 2026 16:09:00 -0000</pubDate>
     </item>
     <item>
       <title>Human medicines European public assessment report (EPAR): Wegovy, semaglutide, Date of authorisation: 06/01/2022, Revision: 20, Status: Authorised</title>
@@ -40,13 +33,6 @@
       <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo</guid>
       <description><![CDATA[Human medicines European public assessment report (EPAR): Foundayo, Orforglipron, Status: Opinion]]></description>
       <pubDate>Fri, 16 Oct 2026 10:00:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>Human medicines European public assessment report (EPAR): Ozempic, semaglutide, Date of authorisation: 08/02/2018, Revision: 22, Status: Authorised</title>
-      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic</link>
-      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic</guid>
-      <description><![CDATA[Human medicines European public assessment report (EPAR): Ozempic, semaglutide, Date of authorisation: 08/02/2018, Revision: 22, Status: Authorised]]></description>
-      <pubDate>Tue, 25 Aug 2026 14:40:00 -0000</pubDate>
     </item>
   </channel>
 </rss>
