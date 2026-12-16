@@ -4,14 +4,21 @@
     <title>EMA Medicine Updates</title>
     <link>https://www.ema.europa.eu/en/medicines</link>
     <description><![CDATA[Monitored updates for specific medicines from the European Medicines Agency.]]></description>
-    <lastBuildDate>Mon, 16 Nov 2026 16:12:00 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:22:00 -0000</lastBuildDate>
     <atom:link href="https://igoraj.github.io/feedr/ema_updates.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 1, Status: Authorised</title>
-      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu</link>
-      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu</guid>
-      <description><![CDATA[Human medicines European public assessment report (EPAR): Kyinsu, insulin icodec,semaglutide, Date of authorisation: 24/11/2025, Revision: 1, Status: Authorised]]></description>
-      <pubDate>Mon, 16 Nov 2026 16:12:00 -0000</pubDate>
+      <title>Kyinsu : EPAR - Product information</title>
+      <link>https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_2.pdf</link>
+      <guid isPermaLink="true">https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_2.pdf</guid>
+      <description><![CDATA[Kyinsu : EPAR - Product information]]></description>
+      <pubDate>Tue, 15 Dec 2026 15:22:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>Human medicines European public assessment report (EPAR): Ablymico, liraglutide, Date of authorisation: 15/07/2026, Revision: 1, Status: Authorised</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/ablymico</link>
+      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/ablymico</guid>
+      <description><![CDATA[Human medicines European public assessment report (EPAR): Ablymico, liraglutide, Date of authorisation: 15/07/2026, Revision: 1, Status: Authorised]]></description>
+      <pubDate>Tue, 03 Nov 2026 13:25:00 -0000</pubDate>
     </item>
     <item>
       <title>Opinion/decision on a Paediatric investigation plan (PIP): Mounjaro, tirzepatide, decision type: PM: decision on the application for modification of an agreed PIP, therapeutic area: Other, PIP number: EMA/PE/0000245851</title>
