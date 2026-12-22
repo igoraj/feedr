@@ -4,15 +4,8 @@
     <title>EMA Medicine Updates</title>
     <link>https://www.ema.europa.eu/en/medicines</link>
     <description><![CDATA[Monitored updates for specific medicines from the European Medicines Agency.]]></description>
-    <lastBuildDate>Fri, 18 Dec 2026 15:22:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:15:00 -0000</lastBuildDate>
     <atom:link href="https://igoraj.github.io/feedr/ema_updates.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Kyinsu : EPAR - Product information</title>
-      <link>https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_3.pdf</link>
-      <guid isPermaLink="true">https://www.ema.europa.eu/system/files/documents/product-information/ema-combined-h-6279-en_3.pdf</guid>
-      <description><![CDATA[Kyinsu : EPAR - Product information]]></description>
-      <pubDate>Fri, 18 Dec 2026 15:22:00 -0000</pubDate>
-    </item>
     <item>
       <title>Human medicines European public assessment report (EPAR): Mounjaro, tirzepatide, Date of authorisation: 15/09/2022, Revision: 23, Status: Authorised</title>
       <link>https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro</link>
@@ -33,6 +26,20 @@
       <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic</guid>
       <description><![CDATA[Human medicines European public assessment report (EPAR): Ozempic, semaglutide, Date of authorisation: 08/02/2018, Revision: 22, Status: Authorised]]></description>
       <pubDate>Tue, 25 Aug 2026 14:40:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>Human medicines European public assessment report (EPAR): Synjardy, empagliflozin,metformin, Date of authorisation: 27/05/2015, Revision: 33, Status: Authorised</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/synjardy</link>
+      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/synjardy</guid>
+      <description><![CDATA[Human medicines European public assessment report (EPAR): Synjardy, empagliflozin,metformin, Date of authorisation: 27/05/2015, Revision: 33, Status: Authorised]]></description>
+      <pubDate>Thu, 06 Aug 2026 15:40:00 -0000</pubDate>
+    </item>
+    <item>
+      <title>Human medicines European public assessment report (EPAR): Synjardy, empagliflozin,metformin, Date of authorisation: 27/05/2015, Revision: 33, Status: Authorised</title>
+      <link>https://www.ema.europa.eu/en/medicines/human/EPAR/synjardy</link>
+      <guid isPermaLink="true">https://www.ema.europa.eu/en/medicines/human/EPAR/synjardy</guid>
+      <description><![CDATA[Human medicines European public assessment report (EPAR): Synjardy, empagliflozin,metformin, Date of authorisation: 27/05/2015, Revision: 33, Status: Authorised]]></description>
+      <pubDate>Thu, 06 Aug 2026 15:40:00 -0000</pubDate>
     </item>
   </channel>
 </rss>
